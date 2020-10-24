@@ -1,0 +1,12 @@
+## Bitácora del proyecto
+
+Tabla de avances del proyecto:
+
+| FECHA | DETALLE |
+| ------------- | ------------- |
+| 05/10/2020  | Carga de Plan de Proyecto en el repositorio |
+| 14/10/2020  | Investigación de las diversas herramientas de monitoreo |
+| 16/10/2020 | Investigación profunda de cada una de ellas |
+| 17/10/2020 | Continuidad de la búsqueda de información detallada |
+| 20/10/2020 | Instalación de la herramienta Virtual Box + instalación de la imágen Raspberry Pi OS (Raspbian) |
+| 22/10/2020 | Videoconferencia de avance con el docente |
