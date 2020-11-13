@@ -12,4 +12,4 @@ Tabla de avances del proyecto:
 | 22/10/2020 | Videoconferencia de avance con el docente |
 | 24/10/2020 | Elaboración del Informe de Avance |
 | 25/10/2020 | Configuración del protocolo SSH para acceso remoto |
-
+| 26/10/2020 | Entrega del Informe de Avance por Ideas |
