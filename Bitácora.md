@@ -11,3 +11,5 @@ Tabla de avances del proyecto:
 | 20/10/2020 | Instalación de la herramienta Virtual Box + instalación de la imagen Raspberry Pi OS (Raspbian) |
 | 22/10/2020 | Videoconferencia de avance con el docente |
 | 24/10/2020 | Elaboración del Informe de Avance |
+| 25/10/2020 | Configuración del protocolo SSH para acceso remoto |
+
