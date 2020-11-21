@@ -13,3 +13,5 @@ Tabla de avances del proyecto:
 | 24/10/2020 | Elaboración del Informe de Avance |
 | 25/10/2020 | Configuración del protocolo SSH para acceso remoto |
 | 26/10/2020 | Entrega del Informe de Avance por Ideas |
+| 02/11/2020 | Configuración de los puertos del router para el acceso remoto a la Raspberry |
+| 07/11/2020 | Instalación de Prometheus y Grafana para las eventuales pruebas |
