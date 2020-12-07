@@ -2,7 +2,7 @@
 
 Tabla de avances del proyecto:
 
-| FECHA | DETALLE |INFORMACIÓN ADICIONAL|
+| FECHA | DETALLE |INFORMACIÓN ADICIONAL (páginas web utilizadas)|
 | ------------- | ------------- |------------- |
 | 05/10/2020  | Carga de Plan de Proyecto en el repositorio |
 | 14/10/2020  | Investigación de las diversas herramientas de monitoreo |
